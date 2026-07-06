@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YUNOCA｜昭島駅徒歩1分 女性専用よもぎ蒸しサロン</title>
+<meta name="description" content="昭島駅南口徒歩1分。女性専用のプライベートサロンYUNOCA。冷え・むくみ・尿漏れ・骨盤底筋・毛穴の悩みに、黄土よもぎ蒸しとビジリスで寄り添います。ペア利用・子連れOK。">
+
+<!-- ✅実写反映済み: OGP画像はサロン入口のWELCOMEサインをフィーチャー。OGP URLは本公開時に正式なサイトURLへ変更してください -->
+<meta property="og:title" content="YUNOCA｜女性専用よもぎ蒸しサロン">
+<meta property="og:description" content="昭島駅南口徒歩1分。巡りを整え、わたしを温める時間。">
+<meta property="og:image" content="assets/images/og-image.jpg">
+<meta property="og:type" content="website">
+
+<!-- Googleフォント: 見出し=Shippori Mincho（明朝）/ 本文=Zen Kaku Gothic New（ゴシック） -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- ▼差し替え用（仮画像）: favicon（現在は未設定。/assets/images/ に favicon.ico 等を置いて有効化してください） -->
+<!-- <link rel="icon" href="assets/images/favicon.ico"> -->
+</head>
+<body>
+
+<!-- ============================================
+     ヘッダー / ナビゲーション
+     ・スクロールで背景が透明→白に変化(main.jsで制御)
+     ・ヘッダー/モバイルナビ/ヒーローのLINEボタンは "#line" （ページ内の予約導線CTAへスクロール）。
+       実際のLINE公式アカウントURLは #line セクション内の予約ボタンに設定済み。
+============================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="logo">YUNOCA</a>
+
+    <nav class="nav-desktop" aria-label="メインナビゲーション">
+      <a href="first-visit.html">初めての方へ</a>
+      <a href="#main-menu">人気の2大メニュー</a>
+      <a href="#concern">お悩みから探す</a>
+      <a href="#staff">店長紹介</a>
+      <a href="gallery.html">店内イメージ</a>
+      <a href="#pricing">料金表</a>
+      <a href="#access">アクセス</a>
+    </nav>
+
+    <a href="#line" class="btn btn-line header-cta">
+      <span class="btn-line-icon" aria-hidden="true">◎</span>LINEで予約・友だち追加
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- モバイル用ドロワーナビ -->
+  <nav class="nav-mobile" id="navMobile" aria-label="モバイルナビゲーション">
+    <a href="first-visit.html">初めての方へ</a>
+    <a href="yomogi.html">黄土よもぎ蒸し</a>
+    <a href="vijilis.html">ビジリス</a>
+    <a href="pore.html">毛穴洗浄</a>
+    <a href="#staff">店長紹介</a>
+    <a href="#reviews">Google口コミ</a>
+    <a href="#pricing">料金</a>
+    <a href="#access">アクセス</a>
+    <a href="#line" class="btn btn-line nav-mobile-cta">LINEで予約・友だち追加</a>
+    <a href="https://beauty.hotpepper.jp/kr/slnH000768727/?vos=cpahpbprosmaf131118005" class="btn btn-hpb nav-mobile-cta" target="_blank" rel="noopener">
+      <span class="btn-hpb-icon" aria-hidden="true">H</span>ホットペッパーで予約する
+    </a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============================================
+       1. ファーストビュー（HERO）
+  ============================================ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <!-- ✅実写反映済み: サロン入口〜施術ルームへ続くアーチの通路（1440x1080） -->
+      <img src="assets/images/archway.jpg" alt="YUNOCA店内、施術ルームへ続くアーチの通路" class="hero-bg-img" data-parallax>
+      <div class="hero-bg-overlay"></div>
+      <!-- 湯気のようにふわっと動く装飾(演出のみ、コンテンツではない) -->
+      <span class="steam steam-1" aria-hidden="true"></span>
+      <span class="steam steam-2" aria-hidden="true"></span>
+      <span class="steam steam-3" aria-hidden="true"></span>
+      <!-- 葉っぱ・光のゆらぎ装飾（控えめな北欧ナチュラルの雰囲気づくり） -->
+      <div class="ambient-deco" aria-hidden="true">
+        <span class="light-glow"></span>
+        <span class="leaf leaf-outline leaf-1"></span>
+        <span class="leaf leaf-outline leaf-2"></span>
+      </div>
+    </div>
+
+    <div class="hero-inner">
+      <p class="hero-eyebrow reveal">WOMEN ONLY YOMOGI STEAM SALON</p>
+      <h1 class="hero-title reveal">
+        温まる前から、<br class="only-mobile">もう楽しい。
+      </h1>
+      <p class="hero-sub reveal">
+        ハーブを選び、マントを選び、季節のハーブティーを選ぶ。<br>
+        YUNOCAは、選ぶ時間から始まる温活サロンです。
+      </p>
+
+      <div class="hero-actions reveal">
+        <a href="#line" class="btn btn-line btn-large">
+          <span class="btn-line-icon" aria-hidden="true">◎</span>LINEで予約・友だち追加
+        </a>
+        <a href="https://beauty.hotpepper.jp/kr/slnH000768727/?vos=cpahpbprosmaf131118005" class="btn btn-hpb btn-large" target="_blank" rel="noopener">
+          <span class="btn-hpb-icon" aria-hidden="true">H</span>ホットペッパーで予約する
+        </a>
+        <a href="first-visit.html" class="btn btn-outline btn-large">初めての方はこちら</a>
+      </div>
+      <div class="hero-actions-sub reveal">
+        <a href="#concern" class="hero-link-about">あなたのお悩みから探す ↓</a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="次のセクションへスクロール">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============================================
+       1.5 体験の流れ（コンセプト全面改修で新設）
+       ・クライアントからのフィードバックに基づき、「温まる・汗をかく」訴求ではなく
+         「選ぶ楽しさ・過ごす時間の心地よさ」を伝えるセクション。
+       ・体験する順番（ハーブ→マント→ハーブティー→ブース→施術後）で写真とコピーを配置。
+       ・detail-block / detail-block-grid は yomogi.html 等と共通のコンポーネントを再利用。
+  ============================================ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="section-eyebrow reveal center">YUNOCA EXPERIENCE</p>
+      <h2 class="section-title center reveal">選ぶ時間から、はじまる温活</h2>
+      <p class="section-lead center reveal">
+        「温まる」「汗をかく」はもちろんですが、YUNOCAの一番の魅力は、<br class="only-mobile">
+        そこに至るまでの「選ぶ楽しさ」と「過ごす時間の心地よさ」です。
+      </p>
+
+      <div class="detail-block detail-block-grid" style="margin-top:56px;">
+        <div class="detail-block-media reveal">
+          <img src="assets/images/herb-plate.jpg" alt="お好きなハーブを選べるハーブビュッフェ" loading="lazy">
+        </div>
+        <div class="detail-block-copy reveal">
+          <p class="section-eyebrow">01 ／ HERB BUFFET</p>
+          <h3 class="section-title" style="font-size:1.5rem;">ハーブビュッフェ ― 選ぶ時間から、もう楽しい</h3>
+          <p>
+            その日の気分や体調に合わせて、お好きなハーブを自由に選べます。
+            飲用にも使える上質なハーブだけを厳選し、季節ごとに一部が入れ替わるので、
+            毎回新しい組み合わせに出会えます。
+          </p>
+          <p>「ハーブ選びが一番楽しい」というお客様の声を、よくいただきます。</p>
+        </div>
+      </div>
+
+      <div class="detail-block detail-block-grid reverse" style="margin-top:56px;">
+        <div class="detail-block-media reveal">
+          <img src="assets/images/mantle-capes.jpg" alt="お好みに合わせて選べるマント" loading="lazy">
+        </div>
+        <div class="detail-block-copy reveal">
+          <p class="section-eyebrow">02 ／ MANTLE</p>
+          <h3 class="section-title" style="font-size:1.5rem;">マントも、あなた好みに</h3>
+          <p>
+            暑がりの方にはさらりとした素材を、寒がりの方にはあたたかみのある素材を。
+            その日の気分で、色や柄を選ぶ楽しみもあります。
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-block detail-block-grid" style="margin-top:56px;">
+        <div class="detail-block-media reveal">
+          <img src="assets/images/herb-tea-illustration.svg" alt="蒸し時間に楽しむ季節のハーブティー" loading="lazy">
+        </div>
+        <div class="detail-block-copy reveal">
+          <p class="section-eyebrow">03 ／ HERB TEA</p>
+          <h3 class="section-title" style="font-size:1.5rem;">蒸している間は、ハーブティーとひと息</h3>
+          <p>
+            蒸し時間には、季節にあわせたハーブティーをご用意しています。
+            蒸すハーブとは別に、飲んで楽しむ時間も。季節によって内容が変わるので、
+            いつ来ても新しい味わいに出会えます。
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-block detail-block-grid reverse" style="margin-top:56px;">
+        <div class="detail-block-media reveal">
+          <img src="assets/images/corner-lamp.jpg" alt="ブースの中で過ごすプライベートな時間" loading="lazy">
+        </div>
+        <div class="detail-block-copy reveal">
+          <p class="section-eyebrow">04 ／ PRIVATE TIME</p>
+          <h3 class="section-title" style="font-size:1.5rem;">ブースの中は、あなただけの時間</h3>
+          <p>
+            カーテンを閉めれば、そこは自分だけのプライベート空間。
+            ぼんやり過ごしても、本を読んでも、スマホを見ても。
+            誰にも気を遣わず、心のままに過ごせます。
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-block detail-block-grid" style="margin-top:56px;">
+        <div class="detail-block-media reveal">
+          <img src="assets/images/makeup-pink.jpg" alt="施術後に使えるドレッサーやドライヤー" loading="lazy">
+        </div>
+        <div class="detail-block-copy reveal">
+          <p class="section-eyebrow">05 ／ AFTER CARE</p>
+          <h3 class="section-title" style="font-size:1.5rem;">施術のあとも、抜かりなく</h3>
+          <p>
+            かわいいドレッサー、ドライヤー、ヘアアイロンを完備。
+            お出かけ前や仕事帰りでも、身支度を整えてから安心してお帰りいただけます。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       初めての方へ（短い誘導セクション）
+       ・詳しい内容は first-visit.html にまとめています。ここでは要点のみ紹介します。
+  ============================================ -->
+  <section class="section fv-teaser">
+    <div class="container">
+      <p class="section-eyebrow reveal center">FIRST VISIT</p>
+      <h2 class="section-title center reveal">初めての方へ</h2>
+      <p class="section-lead center reveal">
+        よもぎ蒸しサロンは初めて、という方もどうぞご安心ください。
+      </p>
+
+      <ul class="fv-teaser-list reveal">
+        <li>初めてでも安心してご利用いただけます</li>
+        <li>服装や持ち物のご心配は不要です</li>
+        <li>子連れ・ペア利用もご相談いただけます</li>
+        <li>ご来店の流れを事前に確認できます</li>
+      </ul>
+
+      <div class="fv-teaser-cta reveal">
+        <a href="first-visit.html" class="btn btn-line">初めての方へページを見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       2. YUNOCAについて
+  ============================================ -->
+  <section class="section about" id="about">
+    <div class="ambient-deco" aria-hidden="true">
+      <span class="light-glow"></span>
+      <span class="leaf leaf-1"></span>
+    </div>
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <!-- ✅実写反映済み: 施術ルームの照明・小物コーナー -->
+        <img src="assets/images/corner-lamp.jpg" alt="YUNOCAの落ち着いた店内イメージ" loading="lazy">
+        <div class="about-media-ring" aria-hidden="true"></div>
+      </div>
+
+      <div class="about-copy">
+        <p class="section-eyebrow reveal">ABOUT YUNOCA</p>
+        <h2 class="section-title reveal">わたしだけの時間を、<br>安心できる場所で。</h2>
+        <p class="reveal">
+          YUNOCAは、女性専用のプライベートよもぎ蒸しサロンです。
+          知らない誰かの視線を気にせず、自分のペースで身体と向き合える。
+          そんな落ち着いた空間づくりを大切にしています。
+        </p>
+        <p class="reveal">
+          冷えやむくみ、尿漏れ、姿勢の変化、毛穴の悩み……。
+          年齢や体調とともに変わっていく「わたしのお悩み」に、
+          ひとつひとつ寄り添えるメニューをご用意しています。
+        </p>
+        <p class="reveal">
+          駅から徒歩1分という通いやすさも、YUNOCAらしさのひとつ。
+          仕事帰りにも、お子さま連れのお出かけの合間にも、
+          気負わず立ち寄っていただけるサロンを目指しています。
+        </p>
+
+        <ul class="about-points reveal">
+          <li>女性専用のプライベート空間</li>
+          <li>昭島駅南口 徒歩1分</li>
+          <li>お一人でもペアでも、子連れでも通える</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       お悩み診断
+       ・選択肢をクリックすると、対応する結果パネルのみ表示されます（main.jsで制御）。
+       ・▼差し替え用: 選択肢や結果文言は自由に増減・編集してください。
+  ============================================ -->
+  <section class="section diagnosis" id="diagnosis">
+    <div class="container">
+      <p class="section-eyebrow reveal center">CHECK</p>
+      <h2 class="section-title center reveal">お悩み診断</h2>
+      <p class="section-lead center reveal">
+        気になるお悩みを選ぶだけで、あなたに合うメニューがわかります。
+      </p>
+
+      <div class="diagnosis-box reveal">
+        <p class="diagnosis-question">今、気になるお悩みは？</p>
+
+        <div class="diagnosis-options" role="group" aria-label="お悩みを選択">
+          <button type="button" class="diagnosis-option" data-target="result-yomogi">冷え</button>
+          <button type="button" class="diagnosis-option" data-target="result-yomogi">むくみ</button>
+          <button type="button" class="diagnosis-option" data-target="result-yomogi">リラックス</button>
+          <button type="button" class="diagnosis-option" data-target="result-vijilis">尿漏れ</button>
+          <button type="button" class="diagnosis-option" data-target="result-vijilis">骨盤底筋</button>
+          <button type="button" class="diagnosis-option" data-target="result-vijilis">姿勢</button>
+          <button type="button" class="diagnosis-option" data-target="result-pore">毛穴</button>
+          <button type="button" class="diagnosis-option" data-target="result-pore">くすみ</button>
+        </div>
+
+        <p class="diagnosis-placeholder" id="diagnosisPlaceholder">お悩みを選ぶと、おすすめのメニューが表示されます。</p>
+
+        <div class="diagnosis-result" id="result-yomogi">
+          <p class="diagnosis-result-label">あなたにおすすめは</p>
+          <p class="diagnosis-result-menu">黄土よもぎ蒸し</p>
+          <p class="diagnosis-result-text">
+            冷えやむくみ、巡りの滞りをじんわりと温めて整えます。リラックスしたい方にもおすすめです。
+          </p>
+          <a href="yomogi.html" class="btn btn-outline">詳しく見る</a>
+        </div>
+
+        <div class="diagnosis-result" id="result-vijilis">
+          <p class="diagnosis-result-label">あなたにおすすめは</p>
+          <p class="diagnosis-result-menu">骨盤底筋チェア「ビジリス」</p>
+          <p class="diagnosis-result-text">
+            専用チェアに座るだけで骨盤底筋にアプローチ。尿漏れや姿勢の変化が気になる方に。
+          </p>
+          <a href="vijilis.html" class="btn btn-outline">詳しく見る</a>
+        </div>
+
+        <div class="diagnosis-result" id="result-pore">
+          <p class="diagnosis-result-label">あなたにおすすめは</p>
+          <p class="diagnosis-result-menu">毛穴洗浄（オプション）</p>
+          <p class="diagnosis-result-text">
+            よもぎ蒸しで開いた毛穴の汚れをやさしくオフ。肌のくすみが気になる方向けのオプションメニューです。
+          </p>
+          <a href="pore.html" class="btn btn-outline">詳しく見る</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       3. 人気の2大メニュー（黄土よもぎ蒸し・ビジリス）
+  ============================================ -->
+  <section class="section main-menu" id="main-menu">
+    <div class="container">
+      <p class="section-eyebrow reveal center">MAIN MENU</p>
+      <h2 class="section-title center reveal">人気の2大メニュー</h2>
+      <p class="section-lead center reveal">
+        YUNOCAで一番人気の2つのメニュー。まずはこちらから、あなたに合う方法を見つけてください。
+      </p>
+
+      <div class="main-menu-grid">
+        <!-- メインメニュー1: 黄土よもぎ蒸し -->
+        <article class="main-menu-card reveal">
+          <span class="main-menu-badge">POPULAR No.1</span>
+          <div class="main-menu-card-media">
+            <!-- ✅実写反映済み: 黄土座器クローズアップ -->
+            <img src="assets/images/yomogi-close.jpg" alt="黄土よもぎ蒸し" loading="lazy">
+          </div>
+          <div class="main-menu-card-body">
+            <h3>黄土よもぎ蒸し</h3>
+            <p>
+              韓国伝統の黄土座器を使用し、よもぎをはじめとした薬草を煮出した蒸気で
+              全身をじんわりと温めます。冷えやむくみ、巡りの滞りが気になる方に。
+              お好きなハーブとマントを選ぶところから、もう楽しい時間です。
+            </p>
+            <ul class="main-menu-tags" aria-label="こんなお悩みに">
+              <li>冷え</li>
+              <li>むくみ</li>
+              <li>リラックスしたい</li>
+            </ul>
+            <div class="main-menu-card-footer">
+              <div class="menu-price">
+                <span class="menu-price-label">料金</span>
+                <!-- ▼差し替え用（仮料金）: 料金はダミーです -->
+                <span class="menu-price-value">¥4,500〜（税込）</span>
+              </div>
+              <a href="yomogi.html" class="btn btn-outline main-menu-card-link">詳しく見る</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- メインメニュー2: ビジリス -->
+        <article class="main-menu-card reveal">
+          <span class="main-menu-badge">POPULAR No.2</span>
+          <div class="main-menu-card-media">
+            <!-- ✅実写反映済み: BIJIRISチェア -->
+            <img src="assets/images/vijilis-chair.jpg" alt="骨盤底筋チェア ビジリス" loading="lazy">
+          </div>
+          <div class="main-menu-card-body">
+            <h3>骨盤底筋チェア「ビジリス」</h3>
+            <p>
+              専用チェアに座るだけで骨盤底筋にアプローチ。
+              産後や年齢による変化が気になる方、下半身の巡りをサポートしたい方に。
+            </p>
+            <ul class="main-menu-tags" aria-label="こんなお悩みに">
+              <li>尿漏れ</li>
+              <li>骨盤底筋</li>
+              <li>姿勢</li>
+            </ul>
+            <div class="main-menu-card-footer">
+              <div class="menu-price">
+                <span class="menu-price-label">料金</span>
+                <span class="menu-price-value">¥3,000〜（税込）</span>
+              </div>
+              <a href="vijilis.html" class="btn btn-outline main-menu-card-link">詳しく見る</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- オプションメニュー: 毛穴洗浄（あえて小さく紹介） -->
+      <div class="option-menu reveal">
+        <p class="option-menu-label">OPTION MENU</p>
+        <div class="option-menu-card">
+          <div class="option-menu-media">
+            <!-- ✅実写反映済み: Koh To Ka スキンケアシリーズ -->
+            <!-- ✅実写反映済み: 毛穴洗浄のイメージ写真 -->
+            <img src="assets/images/pore-treatment.jpg" alt="毛穴洗浄" loading="lazy">
+          </div>
+          <div class="option-menu-body">
+            <h4>毛穴洗浄</h4>
+            <p>よもぎ蒸しで開いた毛穴の汚れを、やさしいケアでオフ。肌のくすみが気になる方向けのオプションです。</p>
+          </div>
+          <div class="option-menu-price">
+            <span class="menu-price-value">¥2,500〜</span>
+            <!-- ▼差し替え用（仮URL）: 詳細ページ作成後、正式なURLに差し替えてください -->
+            <a href="pore.html" class="option-menu-link">詳しく見る ›</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       4. YUNOCAのこだわり
+  ============================================ -->
+  <section class="section commitment" id="commitment">
+    <div class="container">
+      <p class="section-eyebrow reveal center">COMMITMENT</p>
+      <h2 class="section-title center reveal">YUNOCAのこだわり</h2>
+
+      <div class="commitment-grid">
+        <div class="commitment-card reveal">
+          <span class="commitment-icon" aria-hidden="true">◎</span>
+          <h3>黄土座器</h3>
+          <p>韓国伝統の黄土製の座器を使用。安定した温度で身体をじんわり温めます。</p>
+        </div>
+        <div class="commitment-card reveal">
+          <span class="commitment-icon" aria-hidden="true">❀</span>
+          <h3>ハーブビュッフェ</h3>
+          <p>お好みのハーブを自由に選べる、ハーブビュッフェをご用意しています。</p>
+        </div>
+        <div class="commitment-card reveal">
+          <span class="commitment-icon" aria-hidden="true">◇</span>
+          <h3>セミセルフ形式</h3>
+          <p>スタッフが準備をお手伝いしながら、ご自身のペースで楽しめる形式です。</p>
+        </div>
+        <div class="commitment-card reveal">
+          <span class="commitment-icon" aria-hidden="true">♡</span>
+          <h3>ペアブース</h3>
+          <p>ご友人同士や親子でも一緒に。ペアでの利用も可能です。</p>
+        </div>
+        <div class="commitment-card reveal">
+          <span class="commitment-icon" aria-hidden="true">✦</span>
+          <h3>メイクブース</h3>
+          <p>施術後にそのままお出かけできる、メイクブースを完備しています。</p>
+        </div>
+        <div class="commitment-card reveal">
+          <span class="commitment-icon" aria-hidden="true">☺</span>
+          <h3>子連れOK</h3>
+          <p>お子さま連れでも気兼ねなく通える、あたたかい雰囲気づくりを大切にしています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider divider-alt" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+      <path d="M0,30 C150,0 300,60 450,30 C600,0 750,60 900,30 C1050,0 1150,50 1200,30" />
+    </svg>
+  </div>
+
+  <!-- ============================================
+       5. お悩みから探す
+       ・「メニュー紹介」ではなく「お悩みに寄り添うサロン」という印象を伝えるための
+         導線セクション。お悩み→対応メニューへ自然につながる構成。
+  ============================================ -->
+  <section class="section concern" id="concern">
+    <div class="container">
+      <p class="section-eyebrow reveal center">FOR YOU</p>
+      <h2 class="section-title center reveal">あなたのお悩みは、どれですか？</h2>
+      <p class="section-lead center reveal">
+        小さな不調やお悩みに、YUNOCAのメニューがそっと寄り添います。気になるものから、お選びください。
+      </p>
+
+      <div class="concern-grid">
+        <!-- お悩みグループ1 → 黄土よもぎ蒸し -->
+        <a href="yomogi.html" class="concern-card reveal">
+          <p class="concern-card-eyebrow">こんなお悩みに</p>
+          <ul class="concern-card-list">
+            <li>手足の冷え</li>
+            <li>むくみやすい</li>
+            <li>とにかくリラックスしたい</li>
+          </ul>
+          <div class="concern-card-result">
+            <span class="concern-card-arrow" aria-hidden="true">↓</span>
+            <span class="concern-card-menu-name">黄土よもぎ蒸し</span>
+          </div>
+        </a>
+
+        <!-- お悩みグループ2 → ビジリス -->
+        <a href="vijilis.html" class="concern-card reveal">
+          <p class="concern-card-eyebrow">こんなお悩みに</p>
+          <ul class="concern-card-list">
+            <li>尿漏れが気になる</li>
+            <li>骨盤底筋の衰え</li>
+            <li>姿勢の変化</li>
+          </ul>
+          <div class="concern-card-result">
+            <span class="concern-card-arrow" aria-hidden="true">↓</span>
+            <span class="concern-card-menu-name">ビジリス</span>
+          </div>
+        </a>
+
+        <!-- お悩みグループ3 → 毛穴洗浄（オプション） -->
+        <a href="pore.html" class="concern-card concern-card-option reveal">
+          <p class="concern-card-eyebrow">こんなお悩みに</p>
+          <ul class="concern-card-list">
+            <li>毛穴の目立ち</li>
+            <li>肌のくすみ</li>
+          </ul>
+          <div class="concern-card-result">
+            <span class="concern-card-arrow" aria-hidden="true">↓</span>
+            <span class="concern-card-menu-name">毛穴洗浄（オプション）</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       店長紹介
+       ・YUNOCAは店長のYUMIKOが接客・施術を担当するプライベートサロンです（オーナーは別）。
+       ・▼差し替え用（仮画像）: 写真は正方形推奨の実際の店長写真に差し替えてください
+       ・▼差し替え用: 名前・肩書き・メッセージは自由に差し替えてください
+  ============================================ -->
+  <section class="section staff" id="staff">
+    <div class="container">
+      <p class="section-eyebrow reveal center">MANAGER</p>
+      <h2 class="section-title center reveal">店長紹介</h2>
+      <p class="section-lead center reveal">
+        YUNOCAでは、店長のYUMIKOが皆さまをお迎えしています。
+      </p>
+
+      <div class="owner-grid">
+        <div class="owner-media reveal">
+          <!-- ✅実写反映済み: 店長YUMIKOの写真 -->
+          <img src="assets/images/manager.jpg" alt="店長 YUMIKO" loading="lazy">
+          <div class="owner-media-ring" aria-hidden="true"></div>
+        </div>
+        <div class="owner-copy reveal">
+          <p class="owner-name">YUMIKO</p>
+          <p class="owner-role">YUNOCA 店長・セラピスト</p>
+          <p class="owner-message-label">店長からのメッセージ</p>
+          <!-- ▼差し替え用: 店長からのメッセージは自由に差し替えてください -->
+          <p>
+            こんにちは、店長のYUMIKOです。
+            一人ひとりのお悩みやペースに、ゆっくり寄り添える時間をお届けしたいと思っています。
+          </p>
+          <p>
+            忙しい毎日の中で、少しだけ自分のための時間を。
+            そんな想いで、皆さまをお迎えしています。
+          </p>
+          <p class="owner-quote">「わたしだけの時間を、安心できる場所で。」</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       6. 店内イメージ（画像差し替え用カードグリッド）
+  ============================================ -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <p class="section-eyebrow reveal center">GALLERY</p>
+      <h2 class="section-title center reveal">店内イメージ</h2>
+      <p class="section-lead center reveal">
+        落ち着いた雰囲気の店内です。
+      </p>
+
+      <!-- ✅実写反映済み: 店内の様子を6枚抜粋掲載（詳細はgallery.html参照） -->
+      <div class="gallery-grid">
+        <figure class="gallery-card reveal"><img src="assets/images/archway.jpg" alt="施術ルームへ続くアーチの通路" loading="lazy"></figure>
+        <figure class="gallery-card reveal"><img src="assets/images/yomogi-close.jpg" alt="黄土座器" loading="lazy"></figure>
+        <figure class="gallery-card reveal"><img src="assets/images/vijilis-chair.jpg" alt="BIJIRISチェア" loading="lazy"></figure>
+        <figure class="gallery-card reveal"><img src="assets/images/herb-plate.jpg" alt="よもぎ蒸しで使うハーブ" loading="lazy"></figure>
+        <figure class="gallery-card reveal"><img src="assets/images/makeup-pink.jpg" alt="メイクブース" loading="lazy"></figure>
+        <figure class="gallery-card reveal"><img src="assets/images/twin-room.jpg" alt="ペア利用向けのお部屋" loading="lazy"></figure>
+      </div>
+
+      <div class="instagram-cta reveal">
+        <a href="gallery.html" class="btn btn-outline">写真をもっと見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Google口コミ
+       ・「お客様の声」は本セクションに統合しました。
+       ・実際のGoogle口コミより6件を抜粋・匿名化して掲載（本文は原文の意味を変えない範囲で自然な長さに要約）
+       ・各カードを増減する場合は review-card を複製・削除してください
+       ・末尾の「Googleで口コミをもっと見る」ボタンはGoogle口コミページへリンクしています
+  ============================================ -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <p class="section-eyebrow reveal center">GOOGLE REVIEWS</p>
+      <h2 class="section-title center reveal">Google口コミ</h2>
+      <p class="section-lead center reveal">
+        実際にご来店いただいたお客様から、たくさんの嬉しいお声をいただいています。
+        初めての方も、ぜひご参考ください。
+      </p>
+
+      <div class="review-grid">
+        <article class="review-card reveal">
+          <div class="review-head">
+            <span class="review-stars" aria-label="評価5段階中5">★★★★★</span>
+            <span class="review-badge">Google口コミより</span>
+          </div>
+          <p class="review-text">
+            通ううちに「温活」にすっかりハマり、月2回の定額コースと月1回の骨盤底筋チェアが欠かせなくなりました。
+            今回は毛穴洗浄にも挑戦し、肌のトーンが明るくなったことに感動しました。スタッフの方も優しく、通う時間がいつも楽しみです。
+          </p>
+          <div class="review-meta">
+            <span class="review-date">2026年4月</span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-head">
+            <span class="review-stars" aria-label="評価5段階中5">★★★★★</span>
+            <span class="review-badge">Google口コミより</span>
+          </div>
+          <p class="review-text">
+            母娘で利用し、初めて骨盤底筋チェアとよもぎ蒸しを体験しました。尿もれ予防への効果が期待できると教えていただき、
+            それぞれの悩みに合わせたアプローチをしていただけたのが嬉しかったです。よもぎ蒸しで全身がじんわり温まりました。
+          </p>
+          <div class="review-meta">
+            <span class="review-date">2026年2月</span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-head">
+            <span class="review-stars" aria-label="評価5段階中5">★★★★★</span>
+            <span class="review-badge">Google口コミより</span>
+          </div>
+          <p class="review-text">
+            以前は立川に通っていましたが、昭島にできてからはこちらのリピーターです。黄土よもぎ蒸しで体の芯からポカポカと温まり、
+            施術した日はぐっすり眠れて心も体もリフレッシュできます。個室もきれいで安心感があります。
+          </p>
+          <div class="review-meta">
+            <span class="review-date">2025年12月</span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-head">
+            <span class="review-stars" aria-label="評価5段階中5">★★★★★</span>
+            <span class="review-badge">Google口コミより</span>
+          </div>
+          <p class="review-text">
+            癒しの空間でリラックス&amp;リフレッシュできました。よもぎ蒸しで気持ちよく汗をかけ、初めてでもスタッフの方が丁寧に
+            説明してくれるので安心です。ハーブやマントも選べて、駅からすぐでアクセスも便利です。
+          </p>
+          <div class="review-meta">
+            <span class="review-date">2025年10月</span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-head">
+            <span class="review-stars" aria-label="評価5段階中5">★★★★★</span>
+            <span class="review-badge">Google口コミより</span>
+          </div>
+          <p class="review-text">
+            遠赤外線効果があると聞いて黄土の椅子を試しました。内側からじんわり温まり、冷え性の私にはぴったりでした。
+            施術後もポカポカが続いて、定期的に通いたくなりました。
+          </p>
+          <div class="review-meta">
+            <span class="review-date">2025年10月</span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-head">
+            <span class="review-stars" aria-label="評価5段階中5">★★★★★</span>
+            <span class="review-badge">Google口コミより</span>
+          </div>
+          <p class="review-text">
+            ハーブビュッフェは自分で選べるのが楽しく、やり方もスタッフの方が丁寧に教えてくれました。黄土の椅子は座り心地が優しく、
+            芯から温まって気持ちよかったです。内装も素敵でリラックスでき、駅前で通いやすいので続けて通いたいと思います。
+          </p>
+          <div class="review-meta">
+            <span class="review-date">2025年10月</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="review-more reveal" style="text-align:center; margin-top:40px;">
+        <a href="https://share.google/Doo8aprBKhj20loc5" class="btn btn-outline" target="_blank" rel="noopener">Googleで口コミをもっと見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       料金表
+  ============================================ -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <p class="section-eyebrow reveal center">PRICE</p>
+      <h2 class="section-title center reveal">料金表</h2>
+      <p class="section-lead center reveal">※料金はすべて仮の内容です。本公開前に正式な料金へ差し替えてください。</p>
+
+      <div class="pricing-grid">
+        <!-- 通常メニュー -->
+        <div class="pricing-card reveal">
+          <h3>通常メニュー</h3>
+          <table class="pricing-table">
+            <tbody>
+              <tr><th>黄土よもぎ蒸し（45分）</th><td>¥4,500</td></tr>
+              <tr><th>黄土よもぎ蒸し（60分）</th><td>¥5,500</td></tr>
+              <tr><th>ビジリス（20分）</th><td>¥3,000</td></tr>
+              <tr><th>毛穴洗浄</th><td>¥2,500</td></tr>
+              <tr><th>ペア利用（お二人様）</th><td>¥8,500</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 月額会員メニュー -->
+        <div class="pricing-card pricing-card-highlight reveal">
+          <span class="pricing-badge">人気</span>
+          <h3>月額会員メニュー</h3>
+          <table class="pricing-table">
+            <tbody>
+              <tr><th>月4回コース</th><td>¥16,000/月</td></tr>
+              <tr><th>月8回コース</th><td>¥28,000/月</td></tr>
+              <tr><th>通い放題コース</th><td>¥38,000/月</td></tr>
+            </tbody>
+          </table>
+          <p class="pricing-note">※入会金：¥5,000（税込）</p>
+        </div>
+
+        <!-- オプション -->
+        <div class="pricing-card reveal">
+          <h3>オプション</h3>
+          <table class="pricing-table">
+            <tbody>
+              <tr><th>ハーブビュッフェ追加</th><td>¥500</td></tr>
+              <tr><th>メイクブース利用</th><td>¥300</td></tr>
+              <tr><th>タオルレンタル</th><td>¥200</td></tr>
+              <tr><th>お子さま同席</th><td>無料</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FAQ（よくある質問／アコーディオン開閉）
+       ・▼差し替え用: faq-itemを増減・編集して実際の質問内容に差し替えてください
+  ============================================ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <p class="section-eyebrow reveal center">FAQ</p>
+      <h2 class="section-title center reveal">よくある質問</h2>
+      <p class="section-lead center reveal">ご予約前によくいただくご質問をまとめました。</p>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>初めてでも利用できますか？</span>
+            <span class="faq-question-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              はい、ご利用いただけます。スタッフが準備からサポートしますので、
+              よもぎ蒸しが初めての方でも安心してお過ごしいただけます。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>子どもを連れて行っても大丈夫ですか？</span>
+            <span class="faq-question-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              子連れOKです。お子さま同席の場合も追加料金はかかりません。
+              詳しい年齢制限や注意事項はご予約時にお気軽にご相談ください。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>生理中でも利用できますか？</span>
+            <span class="faq-question-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              生理中はよもぎ蒸しのご利用をお控えいただいております。
+              ビジリスなど一部メニューはご案内できる場合がありますので、ご相談ください。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>予約の変更・キャンセルはできますか？</span>
+            <span class="faq-question-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              LINE公式アカウントから変更・キャンセルが可能です。
+              ▼差し替え用（仮料金）: キャンセルポリシー（期限や料金）が決まりましたらここに記載してください。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            <span>何を持っていけばいいですか？</span>
+            <span class="faq-question-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              基本的な館内着・タオルはご用意しております。
+              お着替えやスキンケア用品など、お好みのものがあればお持ちください。
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       8. アクセス
+  ============================================ -->
+  <section class="section access" id="access">
+    <div class="container access-grid">
+      <div class="access-info reveal">
+        <p class="section-eyebrow">ACCESS</p>
+        <h2 class="section-title">アクセス</h2>
+        <dl class="access-list">
+          <div class="access-row">
+            <dt>店名</dt>
+            <dd>YUNOCA（ユノカ）</dd>
+          </div>
+          <div class="access-row">
+            <dt>所在地</dt>
+            <!-- ▼差し替え用: 詳細な住所・建物名を追記してください -->
+            <dd>東京都昭島市（昭島駅南口徒歩1分）</dd>
+          </div>
+          <div class="access-row">
+            <dt>アクセス</dt>
+            <dd>JR青梅線 昭島駅 南口より徒歩1分</dd>
+          </div>
+          <div class="access-row">
+            <dt>営業時間</dt>
+            <!-- ▼差し替え用: 実際の営業時間・定休日に変更してください -->
+            <dd>10:00〜19:00（完全予約制）<br>定休日：不定休</dd>
+          </div>
+        </dl>
+        <div class="cta-group">
+          <a href="#line" class="btn btn-line">LINEで予約・友だち追加</a>
+          <a href="https://beauty.hotpepper.jp/kr/slnH000768727/?vos=cpahpbprosmaf131118005" class="btn btn-hpb" target="_blank" rel="noopener">
+            <span class="btn-hpb-icon" aria-hidden="true">H</span>ホットペッパーで予約する
+          </a>
+        </div>
+      </div>
+
+      <div class="access-map reveal">
+        <!--
+          ▼差し替え用: Googleマップの埋め込み
+          Googleマップで店舗を検索 → 共有 → 「地図を埋め込む」からiframeコードを取得し、
+          下記のコメントアウトを外して置き換えてください。
+        -->
+        <!--
+        <iframe
+          src="https://www.google.com/maps/embed?pb=YOUR_EMBED_CODE_HERE"
+          width="100%" height="100%" style="border:0;" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+        -->
+        <div class="access-map-placeholder">
+          <p>Googleマップ<br>（本公開時に埋め込み予定）</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Instagram・LINEへの誘導
+       ・✅最新投稿の自動表示は行わず、それぞれの公式アカウントへ誘導するシンプルな導線に変更
+  ============================================ -->
+  <section class="section sns" id="instagram">
+    <div class="container">
+      <p class="section-eyebrow reveal center">CONNECT WITH US</p>
+      <h2 class="section-title center reveal">InstagramやLINEでもつながれます</h2>
+      <p class="section-lead center reveal">
+        サロンの雰囲気や最新情報、お得なクーポンなどをお届けしています。
+      </p>
+
+      <div class="sns-links reveal">
+        <a href="https://www.instagram.com/yunoca.akishima.yomogi/" class="sns-link-card" target="_blank" rel="noopener">
+          <span class="sns-link-icon" aria-hidden="true">📷</span>
+          <span class="sns-link-body">
+            <span class="sns-link-title">Instagram</span>
+            <span class="sns-link-desc">サロンの雰囲気や店内の様子をお届け</span>
+          </span>
+        </a>
+        <a href="https://line.me/R/ti/p/@068bncyn?ts=10302002&amp;oat_content=url" class="sns-link-card" target="_blank" rel="noopener">
+          <span class="sns-link-icon" aria-hidden="true">◎</span>
+          <span class="sns-link-body">
+            <span class="sns-link-title">LINE公式アカウント</span>
+            <span class="sns-link-desc">ご予約・お友だち限定クーポンはこちら</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       お知らせ・ブログ
+       ・ホームページ内ではブログを更新せず、ホットペッパービューティーのブログ機能で更新する運用のため、
+         ページは作成せず、ホットペッパーへのリンクボタンのみ設置しています。
+       ・▼差し替え用（仮URL）: 下記URLをホットペッパービューティーの「お店ブログ」正式URLに差し替えてください。
+  ============================================ -->
+  <section class="section news">
+    <div class="container news-inner reveal">
+      <p class="section-eyebrow center">NEWS</p>
+      <h2 class="section-title center">最新のお知らせ・ブログ</h2>
+      <p class="section-lead center">
+        キャンペーンや空き状況などの最新情報は、ホットペッパービューティーのお店ブログで更新しています。
+      </p>
+      <a href="https://beauty.hotpepper.jp/kr/slnH000768727/?vos=cpahpbprosmaf131118005" class="btn btn-hpb btn-large" target="_blank" rel="noopener">
+        <span class="btn-hpb-icon" aria-hidden="true">H</span>最新のお知らせ・ブログはこちら
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================
+       9. 予約導線（CTA）
+  ============================================ -->
+  <section class="section reserve" id="line">
+    <div class="ambient-deco" aria-hidden="true">
+      <span class="light-glow"></span>
+      <span class="leaf leaf-1"></span>
+      <span class="leaf leaf-2"></span>
+    </div>
+    <div class="container reserve-inner reveal">
+      <p class="section-eyebrow center">RESERVATION</p>
+      <h2 class="section-title center">巡りを整える時間を、<br class="only-mobile">今日、始めませんか。</h2>
+      <p class="section-lead center">
+        ご予約・お問い合わせは、LINE公式アカウントまたはホットペッパービューティーから、いつでも簡単に。
+      </p>
+      <div class="cta-group center">
+        <a href="https://line.me/R/ti/p/@068bncyn?ts=10302002&amp;oat_content=url" class="btn btn-line btn-large">
+          <span class="btn-line-icon" aria-hidden="true">◎</span>LINEで予約・友だち追加
+        </a>
+        <a href="https://beauty.hotpepper.jp/kr/slnH000768727/?vos=cpahpbprosmaf131118005" class="btn btn-hpb btn-large" target="_blank" rel="noopener">
+          <span class="btn-hpb-icon" aria-hidden="true">H</span>ホットペッパーで予約する
+        </a>
+      </div>
+      <p class="hpb-note center">ホットペッパービューティーからは24時間いつでもネット予約が可能です。</p>
+      <p class="line-perk">
+        <span class="line-perk-icon" aria-hidden="true">🎁</span>
+        LINEでは毎月、お友だち限定クーポンを配信しています。ご予約はもちろん、最新のお知らせやキャンペーン情報もいち早くお届け。まずはお気軽に、お友だち追加してください。
+      </p>
+      <div class="line-benefit-card center reveal">
+        <p class="line-benefit-title"><span aria-hidden="true">🎁</span>LINE友だち限定</p>
+        <ul class="line-benefit-list">
+          <li>毎月限定クーポン</li>
+          <li>キャンペーン情報</li>
+          <li>ご予約・お問い合わせも簡単</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================
+     フッター
+============================================ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">YUNOCA</p>
+      <p>女性専用よもぎ蒸しサロン</p>
+      <p>東京都昭島市／昭島駅南口徒歩1分</p>
+    </div>
+    <nav class="footer-nav" aria-label="フッターナビゲーション">
+      <a href="first-visit.html">初めての方へ</a>
+      <a href="#about">YUNOCAについて</a>
+      <a href="#main-menu">人気の2大メニュー</a>
+      <a href="#concern">お悩みから探す</a>
+      <a href="#staff">店長紹介</a>
+      <a href="gallery.html">店内イメージ</a>
+      <a href="#reviews">Google口コミ</a>
+      <a href="#pricing">料金表</a>
+      <a href="#faq">FAQ</a>
+      <a href="#access">アクセス</a>
+    </nav>
+  </div>
+  <p class="footer-copyright">&copy; 2026 YUNOCA. All Rights Reserved.</p>
+</footer>
+
+<!-- スマホ画面下部に固定表示される予約ボタン（LINE + ホットペッパー） -->
+<div class="sticky-cta" id="stickyCta">
+  <a href="#line" class="sticky-cta-btn sticky-cta-line">
+    <span class="btn-line-icon" aria-hidden="true">◎</span>LINE予約
+  </a>
+  <a href="https://beauty.hotpepper.jp/kr/slnH000768727/?vos=cpahpbprosmaf131118005" class="sticky-cta-btn sticky-cta-hpb" target="_blank" rel="noopener">
+    <span class="btn-hpb-icon" aria-hidden="true">H</span>ホットペッパー
+  </a>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
